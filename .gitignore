@@ -1,0 +1,22 @@
+# 前端依赖与构建产物
+front_page/node_modules/
+front_page/dist/
+front_page/.npm/
+
+# 后端 Python 缓存与虚拟环境
+backend/__pycache__/
+backend/venv/
+backend/.env
+*.pyc
+
+# 运行时生成的工作区文件 (忽略生成的试卷和下载的图片，但保留模板)
+exam_workspace/*.pdf
+exam_workspace/*.tex
+exam_workspace/figs/*
+!exam_workspace/figs/.gitkeep 
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+test.py
+流程测试.ipynb
